@@ -14,3 +14,7 @@ auto-delete - A boolean value for specifying whether the queue is deleted when t
 
 This accepts 3 arguments: the message, the exchange and the name of the queue
 
+### AMQPMessage
+
+This accepts 2 arguments: the data and an array of options. For the array of options we specify the delivery_mode to 2 which means that the message is persistent. 
+
