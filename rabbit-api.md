@@ -22,8 +22,7 @@ This accepts 2 arguments: the data and an array of options. For the array of opt
 
 name  type  passive durable auto-delete
 
-`
-public function exchange_declare(
+`public function exchange_declare(
         $exchange,
         $type,
         $passive = false,
@@ -48,16 +47,6 @@ public function basic_publish(
 
 
 public function exchange_bind(
-        $destination,
-        $source,
-        $routing_key = '',
-        $nowait = false,
-        $arguments = null,
-        $ticket = null
-    )
-`
-
-`public function exchange_bind(
         $destination,
         $source,
         $routing_key = '',
