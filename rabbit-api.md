@@ -22,7 +22,7 @@ This accepts 2 arguments: the data and an array of options. For the array of opt
 
 name  type  passive durable auto-delete
 
-
+`
 public function exchange_declare(
         $exchange,
         $type,
@@ -55,3 +55,4 @@ public function exchange_bind(
         $arguments = null,
         $ticket = null
     )
+`
