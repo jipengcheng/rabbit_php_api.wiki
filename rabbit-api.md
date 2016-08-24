@@ -9,3 +9,8 @@ durable - A boolean value for specifying whether the RabbitMQ holds on to a queu
 exclusive - A boolean value for specifying whether the queue is used by only one connection.
 
 auto-delete - A boolean value for specifying whether the queue is deleted when the last subscriber unsubscribes.
+
+### basic_publish
+
+This accepts 3 arguments: the message, the exchange and the name of the queue
+
