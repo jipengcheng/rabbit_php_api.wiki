@@ -56,3 +56,12 @@ public function exchange_bind(
         $ticket = null
     )
 `
+
+`public function exchange_bind(
+        $destination,
+        $source,
+        $routing_key = '',
+        $nowait = false,
+        $arguments = null,
+        $ticket = null
+    )`
