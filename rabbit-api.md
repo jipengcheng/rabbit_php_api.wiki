@@ -18,3 +18,6 @@ This accepts 3 arguments: the message, the exchange and the name of the queue
 
 This accepts 2 arguments: the data and an array of options. For the array of options we specify the delivery_mode to 2 which means that the message is persistent. 
 
+### exchange_declare
+
+name  type  passive durable auto-delete
