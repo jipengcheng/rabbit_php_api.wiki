@@ -1,7 +1,11 @@
 ### The queue_declare method takes up the following arguments:
 
 queue name - A name that you want to use for the queue. You can supply anything for this.
+
 passive - A boolean value for specifying whether to check for an existing exchange.
+
 durable - A boolean value for specifying whether the RabbitMQ holds on to a queue when the server crashes.
+
 exclusive - A boolean value for specifying whether the queue is used by only one connection.
+
 auto-delete - A boolean value for specifying whether the queue is deleted when the last subscriber unsubscribes.
