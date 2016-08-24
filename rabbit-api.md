@@ -55,3 +55,14 @@ name  type  passive durable auto-delete
         $arguments = null,
         $ticket = null
     )`
+
+`public function queue_declare(
+        $queue = '',
+        $passive = false,
+        $durable = false,
+        $exclusive = false,
+        $auto_delete = true,
+        $nowait = false,
+        $arguments = null,
+        $ticket = null
+    )`
