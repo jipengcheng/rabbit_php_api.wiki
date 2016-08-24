@@ -21,3 +21,37 @@ This accepts 2 arguments: the data and an array of options. For the array of opt
 ### exchange_declare
 
 name  type  passive durable auto-delete
+
+
+public function exchange_declare(
+        $exchange,
+        $type,
+        $passive = false,
+        $durable = false,
+        $auto_delete = true,
+        $internal = false,
+        $nowait = false,
+        $arguments = null,
+        $ticket = null
+    )
+
+
+
+public function basic_publish(
+        $msg,
+        $exchange = '',
+        $routing_key = '',
+        $mandatory = false,
+        $immediate = false,
+        $ticket = null
+    )
+
+
+public function exchange_bind(
+        $destination,
+        $source,
+        $routing_key = '',
+        $nowait = false,
+        $arguments = null,
+        $ticket = null
+    )
